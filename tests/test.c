@@ -19,6 +19,7 @@ bool verify(const char *label, uint8_t hash[32], const char *expected) {
     hex[64] = '\0';
     if (strcmp(hex, expected) == 0) {
         printf("[PASS] %s\n", label);
+        printf("  Hash: %s\n", hex);
         return true;
     } else {
         printf("[FAIL] %s\n", label);
