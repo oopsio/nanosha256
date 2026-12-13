@@ -1,6 +1,6 @@
 # nanosha256 - Technical Manual
 
-> Generated on: 2026-12-08
+> Generated on: 2026-12-13
 
 ---
 
